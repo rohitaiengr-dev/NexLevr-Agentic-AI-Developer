@@ -1,0 +1,4 @@
+.env
+__pycache__/
+briefs/
+publish_queue.json
