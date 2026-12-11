@@ -1,0 +1,5 @@
+.env
+__pycache__/
+briefs/
+publish_queue.json
+run_log.txt

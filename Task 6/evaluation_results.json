@@ -1,0 +1,132 @@
+[
+  {
+    "question": "In which city is Zomato headquartered?",
+    "expected": "Gurugram, India",
+    "answer": "Zomato is headquartered in Gurugram (formerly Gurgaon), Haryana, India.",
+    "found": [
+      "gurugram"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 528,
+    "tokens_out": 37,
+    "seconds": 10.207568599958904,
+    "outcome": "finished"
+  },
+  {
+    "question": "In what year was Zomato founded?",
+    "expected": "2008",
+    "answer": "Zomato was founded in 2008 by Deepinder Goyal and Pankaj Chaddah.",
+    "found": [
+      "2008"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 564,
+    "tokens_out": 43,
+    "seconds": 6.304312800057232,
+    "outcome": "finished"
+  },
+  {
+    "question": "What was Zomato's original name before it was renamed?",
+    "expected": "Foodiebay",
+    "answer": "Zomato's original name before it was renamed was Foodiebay, which was launched in 2008 before being rebranded as Zomato in 2010.",
+    "found": [
+      "foodiebay"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 1301,
+    "tokens_out": 128,
+    "seconds": 19.14262920001056,
+    "outcome": "finished"
+  },
+  {
+    "question": "What is the name of Zomato's business supply arm that sells to restaurants?",
+    "expected": "Hyperpure",
+    "answer": "Zomato's business-to-business (B2B) supply arm that sells ingredients and kitchen supplies to restaurants is called **Hyperpure**.",
+    "found": [
+      "hyperpure"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 734,
+    "tokens_out": 83,
+    "seconds": 31.354348200024106,
+    "outcome": "finished"
+  },
+  {
+    "question": "What does Hyperpure supply?",
+    "expected": "Fresh ingredients and kitchen supplies",
+    "answer": "Hyperpure (by Zomato) supplies fresh, high-quality ingredients, kitchen essentials, and supplies directly to restaurants and other B2B food businesses. It serves as an end-to-end B2B supply chain and sourcing platform.",
+    "found": [
+      "ingredient"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 744,
+    "tokens_out": 95,
+    "seconds": 19.02808710001409,
+    "outcome": "finished"
+  },
+  {
+    "question": "Which quick commerce service does Zomato operate?",
+    "expected": "Blinkit",
+    "answer": "Zomato operates **Blinkit** (formerly known as Grofers), a quick commerce service that delivers groceries and essentials within minutes.",
+    "found": [
+      "blinkit"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 438,
+    "tokens_out": 72,
+    "seconds": 79.71119270008057,
+    "outcome": "finished"
+  },
+  {
+    "question": "What was Blinkit called before it was renamed?",
+    "expected": "Grofers",
+    "answer": "Before it was renamed to Blinkit, the company was called Grofers.",
+    "found": [
+      "grofers"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 1088,
+    "tokens_out": 35,
+    "seconds": 7.6083678000140935,
+    "outcome": "finished"
+  },
+  {
+    "question": "Which app does Zomato operate for live events and ticketing?",
+    "expected": "District",
+    "answer": "Zomato operates an app called **District** for its going-out vertical, which handles live events, ticketing, dining, and movies.",
+    "found": [
+      "district"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 1253,
+    "tokens_out": 52,
+    "seconds": 9.55121990002226,
+    "outcome": "finished"
+  },
+  {
+    "question": "What is the name of the parent company of Zomato since 2025?",
+    "expected": "Eternal",
+    "answer": "In February 2025, Zomato Limited officially changed its corporate name to Eternal Limited. Therefore, its parent company is Eternal Limited.",
+    "found": [
+      "eternal"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 637,
+    "tokens_out": 56,
+    "seconds": 7.188020600005984,
+    "outcome": "finished"
+  },
+  {
+    "question": "Which country is Zomato based in?",
+    "expected": "India",
+    "answer": "Zomato is based in India, with its headquarters located in Gurugram, Haryana.",
+    "found": [
+      "india"
+    ],
+    "accuracy": 1.0,
+    "tokens_in": 566,
+    "tokens_out": 39,
+    "seconds": 7.267069999943487,
+    "outcome": "finished"
+  }
+]

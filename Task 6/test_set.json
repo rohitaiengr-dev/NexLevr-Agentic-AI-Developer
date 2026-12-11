@@ -1,0 +1,52 @@
+[
+  {
+    "question": "In which city is Zomato headquartered?",
+    "expected": "Gurugram, India",
+    "keywords": ["gurugram"]
+  },
+  {
+    "question": "In what year was Zomato founded?",
+    "expected": "2008",
+    "keywords": ["2008"]
+  },
+  {
+    "question": "What was Zomato's original name before it was renamed?",
+    "expected": "Foodiebay",
+    "keywords": ["foodiebay"]
+  },
+  {
+    "question": "What is the name of Zomato's business supply arm that sells to restaurants?",
+    "expected": "Hyperpure",
+    "keywords": ["hyperpure"]
+  },
+  {
+    "question": "What does Hyperpure supply?",
+    "expected": "Fresh ingredients and kitchen supplies",
+    "keywords": ["ingredient"]
+  },
+  {
+    "question": "Which quick commerce service does Zomato operate?",
+    "expected": "Blinkit",
+    "keywords": ["blinkit"]
+  },
+  {
+    "question": "What was Blinkit called before it was renamed?",
+    "expected": "Grofers",
+    "keywords": ["grofers"]
+  },
+  {
+    "question": "Which app does Zomato operate for live events and ticketing?",
+    "expected": "District",
+    "keywords": ["district"]
+  },
+  {
+    "question": "What is the name of the parent company of Zomato since 2025?",
+    "expected": "Eternal",
+    "keywords": ["eternal"]
+  },
+  {
+    "question": "Which country is Zomato based in?",
+    "expected": "India",
+    "keywords": ["india"]
+  }
+]
